@@ -1,0 +1,10 @@
+{
+  "description": "Showcase clinic services and attract new patients with an engaging splash screen and informative content designed for WendyCarl Clinic.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

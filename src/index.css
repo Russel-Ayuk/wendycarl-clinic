@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,300;1,9..144,400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  --color-ivory: #f7f3ee;
+  --color-ivory-dark: #ede8e0;
+  --color-forest: #1a3d2b;
+  --color-forest-mid: #2a5c3f;
+  --color-forest-light: #3d7a55;
+  --color-gold: #c9a55a;
+  --color-gold-light: #e4c98a;
+  --color-charcoal: #1c1c1c;
+  --color-warm-gray: #8a8278;
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-body: 'Outfit', system-ui, sans-serif;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: #f7f3ee;
+  color: #1c1c1c;
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Hide scrollbar by default */
+::-webkit-scrollbar { width: 0px; }
+
+.font-display {
+  font-family: var(--font-display);
+}
